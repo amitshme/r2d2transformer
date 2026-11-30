@@ -1,0 +1,31 @@
+# Training data and benchmark imagery (re-downloadable; ~13GB)
+data/
+hpatches_sequences/
+
+# Model checkpoints. Only NAVER's original R2D2 model is kept in the repo.
+models/*
+*.pt
+!models/r2d2_WASF_N16.pt
+*.pth
+*.ckpt
+
+# HPatches evaluation harness (mihaidusmanu/d2-net), cloned separately.
+d2-net/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environments and IDE
+.venv*/
+.vscode/
+.idea/
+
+# Logs and run artefacts
+*.log
+runs/
+slurm-*.out
